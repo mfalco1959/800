@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luce che attraversa</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #fdfcf6;
+    color: #222;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2em;
+  }
+  h1 {
+    font-size: 2em;
+    margin-bottom: 1em;
+  }
+  p {
+    font-size: 1.1em;
+    max-width: 600px;
+    margin-top: 1em;
+  }
+  button {
+    font-size: 1.5em;
+    padding: 0.8em 2em;
+    margin-top: 1em;
+    background-color: #444;
+    color: #fff;
+    border: none;
+    border-radius: 0.5em;
+    cursor: pointer;
+  }
+  button:active {
+    background-color: #222;
+  }
+</style>
+</head>
+<body>
+
+<h1>Luce che attraversa</h1>
+
+<button id="playBtn">▶ Ascolta</button>
+
+<p>
+I rami non trattengono il cielo. Lo lasciano passare. Per Francesco il mondo non è possesso, è trasparenza. Il creato non è un oggetto da usare, ma una relazione da custodire. La luce attraversa ciò che è semplice. Solo ciò che non trattiene, illumina.
+</p>
+
+<script>
+document.getElementById('playBtn').addEventListener('click', function() {
+    var audio = new Audio('01_luce_che_attraversa.mp3');
+    audio.play();
+});
+</script>
+
+</body>
+</html>
